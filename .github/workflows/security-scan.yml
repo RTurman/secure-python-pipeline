@@ -25,7 +25,7 @@ jobs:
       # Step 3: Container & Dependency Security Scanning
       # Scans open-source packages and Docker environments for vulnerabilities
       - name: Run Container & Dependency Scan (Trivy)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@master
         with:
           scan-type: 'fs'
           format: 'table'
